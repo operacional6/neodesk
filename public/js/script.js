@@ -77,8 +77,8 @@ document.addEventListener("DOMContentLoaded", function () {
                 if (descricaoValue.length < 20) {
                     return error("Tamanho mínimo de 20 caracteres!");
                 }
-                if (descricaoValue.length > 300) {
-                    return error("Tamanho máximo de 300 caracteres!");
+                if (descricaoValue.length > 1000) {
+                    return error("Tamanho máximo de 1000 caracteres!");
                 }
             }
 
